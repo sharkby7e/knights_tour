@@ -18,6 +18,7 @@ servers:
 proxy:
   ssl: true
   hosts:
+    - knight.sidquinsaat.com
     - sidquinsaat.com
     - www.sidquinsaat.com
   app_port: 3000
