@@ -1,8 +1,8 @@
 # Knight's Tour
 
-**[Play it live →](https://sidquinsaat.com)**
+**[Play it live →](https://knight.sidquinsaat.com)**
 
-A Rails app for playing the [Knight's Tour](https://en.wikipedia.org/wiki/Knight%27s_tour) puzzle: move a knight around a chessboard, visiting every square exactly once. Finish, get stuck, or just wander — every attempt can be saved and shows up in the [community gallery](https://sidquinsaat.com/tours).
+A Rails app for playing the [Knight's Tour](https://en.wikipedia.org/wiki/Knight%27s_tour) puzzle: move a knight around a chessboard, visiting every square exactly once. Finish, get stuck, or just wander — every attempt can be saved and shows up in the [community gallery](https://knight.sidquinsaat.com/tours).
 
 ![Knight's Tour board mid-game](docs/screenshot.png)
 
