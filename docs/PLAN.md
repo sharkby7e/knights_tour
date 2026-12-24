@@ -5,7 +5,7 @@ Knight's Tour moves from `sidquinsaat.com` to `knight.sidquinsaat.com`, freeing 
 # Progress
 
 - [x] 1. Change the hostname
-- [ ] 2. Deploy
+- [x] 2. Deploy
 
 ---
 
