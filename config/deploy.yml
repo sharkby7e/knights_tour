@@ -19,8 +19,6 @@ proxy:
   ssl: true
   hosts:
     - knight.sidquinsaat.com
-    - sidquinsaat.com
-    - www.sidquinsaat.com
   app_port: 3000
 
 # Where you keep your container images.

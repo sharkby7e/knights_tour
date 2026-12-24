@@ -6,6 +6,7 @@ Knight's Tour moves from `sidquinsaat.com` to `knight.sidquinsaat.com`, freeing 
 
 - [x] 1. Change the hostname
 - [x] 2. Deploy
+- [x] 3. Release the apex
 
 ---
 
@@ -14,6 +15,9 @@ Deploy config, sitemap, robots and README. Apex and `www` redirect to `knight.` 
 
 ## Step 2 — Deploy
 Add DNS for `knight`, redeploy, submit the new sitemap in Search Console.
+
+## Step 3 — Release the apex
+Drop apex and `www` from deploy config and remove their redirect; the portfolio takes them.
 
 ---
 
